@@ -1,5 +1,9 @@
 #Thanks#
-##We'd Like to thank everyone who's helped MyProg by Alpha Testing, or adding code to the project##
+##We'd Like to thank everyone who's helped MyProg##
+###Code Contributors###
+[JamesPhillipsUK](https://github.com/JamesPhillipsUK/) - [jamesphillipsuk.com](http://jamesphillipsuk.com/)
+
+###Alpha Testers###
 [JamesPhillipsUK](https://github.com/JamesPhillipsUK/) - [jamesphillipsuk.com](http://jamesphillipsuk.com/)
 
 ##Next Page##
