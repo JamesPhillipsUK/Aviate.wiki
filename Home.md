@@ -7,7 +7,7 @@
 ##What is it?##
 >  MyProg is a working title. It stands for My Program, because that's all it is. Put simply, MyProg is so lightweight because it consists simply of a single script, written in C, which handles file I/O and text editing. Put simply, once you have the software installed, navigate to the directory you want to use, then run the program.
 
-_ - MyProg README.md_
+*- MyProg README.md*
 
 MyProg is an ultra-minimalist, ultra-lightweight text editor for *nix OSes.  This software can be installed using our 3-step install (see below) and run directly from your terminal or terminal emulator.
 
@@ -18,6 +18,8 @@ You and find out more about me at: [jamesphillipsuk.com](http://jamesphillipsuk.
 
 ##How to Install##
 ###3-Step Install###
-
+1. The first step to getting MyProg on your computer or server is to download the source files from GitHub.  You can do this by simply going to [the MyProg repository](https://github.com/JamesPhillipsUK/MyProg), clicking "Branch" and selecting the version you want.  Then all you need to do is press "clone or download" and "Download ZIP"
+2. The second step (and don't worry, it's simpler than the first) is to unpack the zip file.  How you unpack this will depend on your unique OS or Distro.  To find out how to do this, your best bet is searching the forums for your OS.
+3. The final step is to open a terminal session / terminal emulator session in the file you have unpacked the MyProg source files into and simply run the command `$sudo make`, or just `# make` if you're the root user.
 
 ##Article 4##
