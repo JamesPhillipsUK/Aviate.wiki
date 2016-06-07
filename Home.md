@@ -24,4 +24,4 @@ You and find out more about me at: [jamesphillipsuk.com](http://jamesphillipsuk.
 3. The final step is to open a terminal session / terminal emulator session in the file you have unpacked the MyProg source files into and simply run the command `$sudo make`, or just `# make` if you're the root user.
 
 ##Next Page##
-[&#8594;Thanks](#)
+[&#8594;Thanks](https://github.com/JamesPhillipsUK/MyProg/wiki/Thanks/)
