@@ -3,6 +3,7 @@
 1. [What is it?](https://github.com/JamesPhillipsUK/MyProg/wiki#what-is-it)
 2. [Who and Why?](https://github.com/JamesPhillipsUK/MyProg/wiki#who-and-why)
 3. [How To Install](https://github.com/JamesPhillipsUK/MyProg/wiki#how-to-install)
+4. [Next Page](https://github.com/JamesPhillipsUK/MyProg/wiki#next-page)
 
 ##What is it?##
 >  MyProg is a working title. It stands for My Program, because that's all it is. Put simply, MyProg is so lightweight because it consists simply of a single script, written in C, which handles file I/O and text editing. Put simply, once you have the software installed, navigate to the directory you want to use, then run the program.
@@ -22,4 +23,5 @@ You and find out more about me at: [jamesphillipsuk.com](http://jamesphillipsuk.
 2. The second step (and don't worry, it's simpler than the first) is to unpack the zip file.  How you unpack this will depend on your unique OS or Distro.  To find out how to do this, your best bet is searching the forums for your OS.
 3. The final step is to open a terminal session / terminal emulator session in the file you have unpacked the MyProg source files into and simply run the command `$sudo make`, or just `# make` if you're the root user.
 
-##Article 4##
+##Next Page##
+[&#8594;Thanks](#)
