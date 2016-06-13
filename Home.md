@@ -24,7 +24,7 @@ You and find out more about me at: [jamesphillipsuk.com](http://jamesphillipsuk.
 3. The final step is to open a terminal session / terminal emulator session in the file you have unpacked the MyProg source files into and simply run the command `$sudo make`, or just `# make` if you're the root user.
 
 ##Copyleft##
-All documentation in this wiki is copyright &copy; James Phillips 2016 <a href="mailto:james@jamesphillipsuk.com">&lt;james@jamesphillipsuk.com&gt;</a> under the terms of the <a href="http://jamesphillipsuk.com/SiteCont/GNUFDL.txt">GNU Free Documentation License</a>
+All documentation in this wiki is copyright &copy; James Phillips 2016 [&lt;james@jamesphillipsuk.com&gt;](mailto:james@jamesphillipsuk.com) under the terms of the [GNU Free Documentation License](http://jamesphillipsuk.com/SiteCont/GNUFDL.txt)
 
 ##Next Page##
 [&#8594;Thanks](https://github.com/JamesPhillipsUK/MyProg/wiki/Thanks/)
