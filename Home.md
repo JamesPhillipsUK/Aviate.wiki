@@ -23,5 +23,8 @@ You and find out more about me at: [jamesphillipsuk.com](http://jamesphillipsuk.
 2. The second step (and don't worry, it's simpler than the first) is to unpack the zip file.  How you unpack this will depend on your unique OS or Distro.  To find out how to do this, your best bet is searching the forums for your OS.
 3. The final step is to open a terminal session / terminal emulator session in the file you have unpacked the MyProg source files into and simply run the command `$sudo make`, or just `# make` if you're the root user.
 
+##Copyleft##
+Copyright (C) James Phillips 2016 <a href="mailto:james@jamesphillipsuk.com">&lt;james@jamesphillipsuk.com&gt;</a> under the terms of the <a href="http://jamesphillipsuk.com/SiteCont/GNUFDL.txt">GNU Free Documentation License</a>
+
 ##Next Page##
 [&#8594;Thanks](https://github.com/JamesPhillipsUK/MyProg/wiki/Thanks/)
