@@ -1,4 +1,4 @@
-#Welcome to the MyProg wiki!#
+#Welcome to the Aviate wiki!#
 ##Contents##
 1. [What is it?](https://github.com/JamesPhillipsUK/Aviate/wiki#what-is-it)
 2. [Who and Why?](https://github.com/JamesPhillipsUK/Aviate/wiki#who-and-why)
