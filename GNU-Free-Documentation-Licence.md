@@ -446,4 +446,4 @@ permit their use in free software.
 
 ---
 ## Next Page
-[&#8592; GNU Free Documentation License](https://github.com/JamesPhillipsUK/Aviate/wiki/gnu-free-documentation-license)
+[&#8592; GNU Free Documentation License](https://github.com/JamesPhillipsUK/Aviate/wiki/thanks)
