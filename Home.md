@@ -3,27 +3,29 @@
 1. [What is it?](https://github.com/JamesPhillipsUK/Aviate/wiki#what-is-it)
 2. [Who and Why?](https://github.com/JamesPhillipsUK/Aviate/wiki#who-and-why)
 3. [How To Install](https://github.com/JamesPhillipsUK/Aviate/wiki#how-to-install)
-4. [Next Page](https://github.com/JamesPhillipsUK/Aviate/wiki#next-page)
 
 ## What is it?
-Aviate, the ultra-lightweight, single-script, terminal text-editor for UNIX-like systems. Aviate is a recursive acronym, which stands for: Aviate Verifiably Is A Text Editor. The Aviate Project started in April 2016, under the title MyProg.
+Aviate, the ultra-lightweight, single-script, terminal text-editor for *Nix systems. Aviate is a recursive acronym, which stands for: Aviate Verifiably Is A Text Editor. The Aviate Project started in April 2016.
 
 Aviate is an ultra-minimalist, ultra-lightweight text editor for *nix OSes.  This software can be installed using our 3-step install (see below) and run directly from your terminal or terminal emulator.
 
 ## Who and Why?
-<img src="http://jamesphillipsuk.com/SiteCont/JamesPic.jpg" alt="Photo of James" style="display:block;" width="100" /> Hi, I'm James.  I'm a Software Engineer from the UK, and I created Aviate with the intent of creating the most lightweight text editor possible - whilst still retaining all necessary functionality.  Just think of the possibilities!  You could install this on a minimal Linux distribution, using less than 10MiB of RAM leaving the rest of your machine running as it should.  Gone are the days when you would have to use overly bloated IDE's slowing your computer down to write a simple piece of code, Aviate gives you what you need, when you need it - nothing more, nothing less.  Imagine having the ability to - rather that adding scripts to your web server via lengthy FTP and sFTP protocols - simply access your server and write the script server-side without drastically reducing performance!
+<img src="https://jamesphillipsuk.com/template/JPUK/images/JamesPicSq.jpg" style="display:block; width:25%; max-width:16rem; margin:0 auto; border-radius:50%;" width="12.5%" alt="Photo of James" /> 
 
-You and find out more about me at: [jamesphillipsuk.com](http://jamesphillipsuk.com/)
+Hi, I'm James, a full-stack app and web app developer, specialising in multi-platform and data-driven applications. I'm IT Director at [TuxSoft Limited](https://tuxsoft.uk), and lead developer for [BlogDraw](https://blogdraw.com).
+
+The idea behind Aviate is a simple, yet elegant one.  I wanted to challenge myself to build the lowest-footprint, fully featured terminal text editor I could.  It's a single script, with under 500 lines of code, and it's incredibly memory efficient.  It does make use of a few external libraries that have a minor effect on the performance efficiency of the program (such as NCurses), but I feel they're worth it for the advantages they provide (That said: if you can come up with a better way to replace these libraries, I'm very interested in what you could have to offer).
+
+You and find out more about me at: [jamesphillipsuk.com](https://jamesphillipsuk.com)
 
 ## How to Install
 ### 3-Step Install
-1. The first step to getting Aviate on your computer or server is to download the source files from GitHub.  You can do this by simply going to [the Aviate repository](https://github.com/JamesPhillipsUK/Aviate), clicking "Branch" and selecting the version you want.  Then all you need to do is press "clone or download" and "Download ZIP"
-2. The second step (and don't worry, it's simpler than the first) is to unpack the zip file.  How you unpack this will depend on your unique OS or Distro.  To find out how to do this, your best bet is searching the forums for your OS.
-3. The final step is to open a terminal session / terminal emulator session in the file you have unpacked the Aviate source files into and simply run the command `$ sudo make`, or just `# make` if you're the root user.
+1. Download the release you want from GitHub, I always suggest running the [latest release](https://github.com/JamesPhillipsUK/Aviate/releases "Find all of the releases here!").  If you have Git installed, you can use `git clone git://github.com/JamesPhillipsUK/Aviate`.
+2. Open a terminal session in the Aviate file you've downloaded (you'll need to uncompress the .zip or .tar.gz if you've downloaded it from the web).
+3. From your terminal, run "`$ sudo make`".
+
+- N.B: Superuser or "sudo" privileges will usually be needed to compile the software.
 
 ## Copyleft
 All documentation in this wiki is copyright &copy; James Phillips 2016 - 2017 [&lt;james@jamesphillipsuk.com&gt;](mailto:james@jamesphillipsuk.com) under the terms of the [GNU Free Documentation License](http://jamesphillipsuk.com/SiteCont/GNUFDL.txt).
 Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled "GNU Free Documentation License".
-
-## Next Page
-[&#8594;Thanks](https://github.com/JamesPhillipsUK/Aviate/wiki/Thanks/)
